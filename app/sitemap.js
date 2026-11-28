@@ -1,0 +1,4 @@
+export default function sitemap() {
+  const url = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  return [{ url, lastModified: new Date(), changeFrequency: "monthly", priority: 1 }];
+}
